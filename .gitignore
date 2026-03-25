@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Data (runtime)
+data/chroma_db/
+data/uploads/
+
+# Telegram bot (not part of public API)
+bot/
+
+# IDE / tools
+.claude/
+.claude-flow/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.swp
+*.swo
+.idea/
+.vscode/
