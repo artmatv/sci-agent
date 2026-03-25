@@ -1,4 +1,4 @@
-# SciAgent — AI-агент для редакции научного журнала
+# AI-агент для автоматизации работы с документами. RAG + LangGraph + Groq
 
 AI-ассистент на базе RAG (Retrieval-Augmented Generation) для работы
 с научными статьями. Загружайте PDF — задавайте вопросы, получайте
@@ -63,6 +63,9 @@ uvicorn app.main:app --reload --port 8000
 ```
 
 Открыть **http://localhost:8000/docs** для Swagger UI.
+
+<img width="895" height="887" alt="image" src="https://github.com/user-attachments/assets/ebe068f2-5347-4620-ad98-5e02cf1558dc" />
+
 
 ## API
 
